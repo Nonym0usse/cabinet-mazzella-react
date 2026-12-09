@@ -13,7 +13,7 @@ const MentionsLegales = () => {
                         <strong>Nom de l'entreprise :</strong> DOCTEUR MAZZELLA DI BOSCO<br />
                         <strong>Forme juridique :</strong> Société d'exercice libéral à responsabilité limitée<br />
                         <strong>Adresse :</strong> 3 RUE DES MIMOSAS 06400 CANNES<br />
-                        <strong>Téléphone :</strong> 01 23 45 67 89<br />
+                        <strong>Téléphone :</strong> 04 93 30 10 00<br />
                         <strong>E-mail :</strong> selarlmdb@gmail.com<br />
                         <strong>Numéro SIRET :</strong> 839 946 704 00021<br />
                     </p>

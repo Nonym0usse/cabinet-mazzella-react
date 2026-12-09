@@ -24,7 +24,7 @@ const Contact = () => {
                                 </li>
                                 <li>
                                     <strong className="text-teal-600">Téléphone :</strong> <br />
-                                    <a href="tel:+0493391000" class="text-red-400 hover:text-red-500">04 93 39 10 00</a>
+                                    <a href="tel:0493301000" class="text-red-400 hover:text-red-500">04 93 30 10 00</a>
                                 </li>
                                 <li>
                                     <strong className="text-teal-600">Email :</strong> <br />

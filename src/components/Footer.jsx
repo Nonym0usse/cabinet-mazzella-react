@@ -41,7 +41,7 @@ const Footer = () => {
                     {/* Column 3 - Contact Us */}
                     <div className="space-y-4">
                         <h3 className="text-lg sm:text-xl font-bold text-white">Nous contacter</h3>
-                        <p className="text-white"><a href="tel:0493391000">04 93 39 10 00</a></p>
+                        <p className="text-white"><a href="tel:0493301000">04 93 30 10 00</a></p>
                         <p className="text-white">selarlmdb@gmail.com</p>
                         <p className="text-white">3 Rue des Mimosas, 06400 Cannes</p>
                     </div>

@@ -18,7 +18,7 @@ const Navbar = () => {
                     <div className="flex justify-end items-center space-x-4">
                         <div className="flex items-center space-x-2">
                             <PhoneIcon className="h-6 w-6 text-gray-50" />
-                            <p className="text-gray-50 font-medium"><a href="tel:0493391000">04 93 39 10 00</a></p>
+                            <p className="text-gray-50 font-medium"><a href="tel:0493301000">04 93 30 10 00</a></p>
                         </div>
                         <div className="flex items-center space-x-2">
                             <EnvelopeIcon className="h-6 w-6 text-gray-50" />
